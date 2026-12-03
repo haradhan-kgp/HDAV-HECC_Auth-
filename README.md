@@ -100,12 +100,4 @@ cd proverif
 
 Notes. `v1` = protocol with the responder proof `z_B` and derived ephemerals, but unmasked proofs; `v2` = proposed protocol. `v2` files `10`-`11` use a private channel for the honest parties and give the attacker copies of all messages (passive adversary). The proof `z = e + c*s` is modelled with the rewrite rules `extractS` and `extractX`, which encode its linearity. Models `12` and `13` are included for completeness; the paper treats those two properties by the game-based argument and not by ProVerif.
 
-## Limitations
 
-* The C code is a verification and costing harness, not a hardened library: confirmation values are compared with `memcmp`, the SHA-256/HKDF implementation is minimal, and `/dev/urandom` is opened on every call.
-* The toy back-end is insecure by design.
-* Security claims of the paper rest on the proofs given there and on the ProVerif results above, including the stated assumptions (commit-first Schnorr, gap HECDH).
-
-## License and citation
-
-MIT License (see `LICENSE`). If you use this code, please cite the paper; see `CITATION.cff`.
