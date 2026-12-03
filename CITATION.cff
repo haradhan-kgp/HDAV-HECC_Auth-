@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "HDAV: reference implementation and ProVerif models"
+type: software
+authors:
+  - family-names: Ghosh
+    given-names: Haradhan
+    affiliation: "Indian Institute of Technology Madras"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/<username>/hdav-hecc-auth"
+preferred-citation:
+  type: article
+  title: "HDAV: Revisiting HECC-Based Authentication for Drone-Assisted Vehicular Networks"
+  authors:
+    - family-names: Ghosh
+      given-names: Haradhan
+  year: 2026

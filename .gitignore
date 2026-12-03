@@ -1,0 +1,9 @@
+# build products
+c/hdav_toy
+c/hdav_openssl
+c/hdav_g2hec
+*.o
+*.a
+# ProVerif outputs
+*.log
+*.out
